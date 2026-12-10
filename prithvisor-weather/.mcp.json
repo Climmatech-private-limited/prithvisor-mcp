@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prithvisor-weather": {
+      "type": "http",
+      "url": "https://api.climmatech.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "prithvisor-weather",
+  "displayName": "PrithVisor Weather",
+  "description": "Ask for the weather anywhere in the world and get forecasts from many models, ClimMaTech's AIRAVAT SANGAM and LITE among them, with GFS, ECMWF and AI models such as GraphCast. A free non-commercial key comes by email: you only confirm it.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ClimMaTech",
+    "url": "https://api.climmatech.com"
+  },
+  "homepage": "https://api.climmatech.com/connect",
+  "repository": "https://github.com/Climmatech-private-limited/prithvisor-mcp",
+  "documentationUrl": "https://api.climmatech.com/connect",
+  "supportUrl": "mailto:admin@climmatech.com",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://api.climmatech.com/privacy",
+  "termsOfServiceUrl": "https://api.climmatech.com/terms",
+  "keywords": [
+    "weather",
+    "forecast",
+    "rain",
+    "temperature",
+    "wind",
+    "climate",
+    "india"
+  ],
+  "license": "MIT"
+}

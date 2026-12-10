@@ -1,0 +1,22 @@
+# PrithVisor Weather for Claude
+
+Ask Claude for the weather anywhere in the world. It gets forecasts from the PrithVisor Weather API by ClimMaTech:
+our own AIRAVAT SANGAM and AIRAVAT LITE, with GFS, ECMWF and AI models such as GraphCast.
+
+In Claude Code:
+
+```
+/plugin install prithvisor-weather --marketplace Climmatech-private-limited/prithvisor-mcp
+```
+
+In Claude: Customize, Plugins, Add, Add marketplace, `Climmatech-private-limited/prithvisor-mcp`, then install
+PrithVisor Weather.
+
+The plugin adds the PrithVisor Weather connector (`https://api.climmatech.com/mcp`) and a short guide that tells
+Claude how to use it. No sign-in is needed to connect. The first time, Claude asks for your email to get you a free
+non-commercial key, and you only confirm the email.
+
+The plugin's files are under the MIT licence; the forecasts themselves come under the API's terms.
+
+More: https://api.climmatech.com/connect. Terms: https://api.climmatech.com/terms. Privacy:
+https://api.climmatech.com/privacy. Help: admin@climmatech.com.

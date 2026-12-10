@@ -1,0 +1,15 @@
+{
+  "name": "climmatech",
+  "description": "ClimMaTech's plugins for Claude: weather forecasts from PrithVisor",
+  "owner": {
+    "name": "ClimMaTech",
+    "email": "admin@climmatech.com"
+  },
+  "plugins": [
+    {
+      "name": "prithvisor-weather",
+      "source": "./prithvisor-weather",
+      "description": "Weather forecasts for any place in the world from many models, right in the chat"
+    }
+  ]
+}
