@@ -12,8 +12,11 @@ description: Get weather forecasts with PrithVisor Weather. Use when the user as
    are ClimMaTech's own models; elsewhere GFS or ECMWF are good defaults. To compare, ask two or three models.
 3. Call `get_forecast` with `product` (the model id from `list_models`), `latitude`, `longitude` and, if the default
    set is not what the user needs, `variables`.
-4. If there is no key, get the user one:
-   - Ask for their email and, in one sentence, what they want forecasts for. Keys made this way are for
+4. The first 5 forecasts in a conversation need no key, and each reply says how many are left. When `get_forecast`
+   says they are used up, the user needs a free key:
+   - Send them to https://api.climmatech.com/free: they get one in a minute by confirming their email. Use the key
+     they give you as `api_key`.
+   - Or get it for them: ask for their email and, in one sentence, what they want forecasts for. Keys made this way are for
      non-commercial use only (personal projects, research, teaching, apps without subscriptions or adverts); never
      set `non_commercial` to true unless that fits. For a business, send them to https://api.climmatech.com/commercial.
    - Call `request_api_key`. Tell the user to open the email from no-reply@climmatech.com and press Confirm, and to
