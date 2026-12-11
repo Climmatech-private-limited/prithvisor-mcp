@@ -1,9 +1,9 @@
 ---
 name: weather-forecast
-description: Get weather forecasts with PrithVisor Weather. Use when the user asks what the weather will be somewhere (temperature, rain, wind, humidity, clouds), whether to expect rain or heat on a day, or how forecast models compare for a place.
+description: Get weather forecasts with PrithVisor. Use when the user asks what the weather will be somewhere (temperature, rain, wind, humidity, clouds), whether to expect rain or heat on a day, or how forecast models compare for a place.
 ---
 
-# Weather forecasts with PrithVisor Weather
+# Weather forecasts with PrithVisor
 
 1. Work out the place and the time the user means. Use the place's latitude and longitude; if the name is ambiguous
    (two towns of the same name), ask once.
