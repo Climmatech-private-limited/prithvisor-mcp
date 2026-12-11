@@ -13,5 +13,5 @@ In Claude Code:
 |---|---|
 | [PrithVisor Weather](prithvisor-weather) | Weather forecasts for any place in the world from many models, right in the chat |
 
-Want the connector without the plugin? Its address is `https://api.climmatech.com/mcp`; see
-https://api.climmatech.com/connect.
+Want the connector without the plugin? Its address is `https://prithvisor.climmatech.com/api/mcp`; see
+https://prithvisor.climmatech.com/api/connect.

@@ -12,12 +12,12 @@ In Claude Code:
 In Claude: Customize, Plugins, Add, Add marketplace, `Climmatech-private-limited/prithvisor-mcp`, then install
 PrithVisor Weather.
 
-The plugin adds the PrithVisor Weather connector (`https://api.climmatech.com/mcp`) and a short guide that tells
+The plugin adds the PrithVisor Weather connector (`https://prithvisor.climmatech.com/api/mcp`) and a short guide that tells
 Claude how to use it. No sign-in is needed to connect, and the first 5 forecasts in a conversation need no key. After
-that you get a free non-commercial key at https://api.climmatech.com/free, or Claude gets it for you and you only
+that you get a free non-commercial key at https://prithvisor.climmatech.com/api/free, or Claude gets it for you and you only
 confirm the email.
 
 The plugin's files are under the MIT licence; the forecasts themselves come under the API's terms.
 
-More: https://api.climmatech.com/connect. Terms: https://api.climmatech.com/terms. Privacy:
-https://api.climmatech.com/privacy. Help: admin@climmatech.com.
+More: https://prithvisor.climmatech.com/api/connect. Terms: https://prithvisor.climmatech.com/api/terms. Privacy:
+https://prithvisor.climmatech.com/api/privacy. Help: admin@climmatech.com.

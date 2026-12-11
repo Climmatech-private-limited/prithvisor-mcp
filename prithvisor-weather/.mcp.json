@@ -2,7 +2,7 @@
   "mcpServers": {
     "prithvisor-weather": {
       "type": "http",
-      "url": "https://api.climmatech.com/mcp"
+      "url": "https://prithvisor.climmatech.com/api/mcp"
     }
   }
 }

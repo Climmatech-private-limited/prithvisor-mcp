@@ -14,11 +14,11 @@ description: Get weather forecasts with PrithVisor Weather. Use when the user as
    set is not what the user needs, `variables`.
 4. The first 5 forecasts in a conversation need no key, and each reply says how many are left. When `get_forecast`
    says they are used up, the user needs a free key:
-   - Send them to https://api.climmatech.com/free: they get one in a minute by confirming their email. Use the key
+   - Send them to https://prithvisor.climmatech.com/api/free: they get one in a minute by confirming their email. Use the key
      they give you as `api_key`.
    - Or get it for them: ask for their email and, in one sentence, what they want forecasts for. Keys made this way are for
      non-commercial use only (personal projects, research, teaching, apps without subscriptions or adverts); never
-     set `non_commercial` to true unless that fits. For a business, send them to https://api.climmatech.com/commercial.
+     set `non_commercial` to true unless that fits. For a business, send them to https://prithvisor.climmatech.com/api/commercial.
    - Call `request_api_key`. Tell the user to open the email from no-reply@climmatech.com and press Confirm, and to
      look in spam if it is not in the inbox.
    - Call `collect_api_key` with the `poll_token` every few seconds until it says `ready`, then repeat the forecast
